@@ -6,7 +6,7 @@
 
 *interest in robotics (also likes cars)*
 
-Developing practical experience across the end-to-end machine learning workflow, with an interest in building intelligent systems.
+Developing experience across the end-to-end machine learning workflow, with a focus on intelligent systems.
 
 ---
 
@@ -22,7 +22,7 @@ Developing practical experience across the end-to-end machine learning workflow,
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white"/> <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/> <img src="https://img.shields.io/badge/ggplot2-447099?style=for-the-badge&logo=r&logoColor=white"/>
 
 <!-- Programming Languages -->
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-3178C6?style=for-the-badge&logo=javascript&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
 
 <!-- Web Development -->
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
@@ -50,6 +50,11 @@ Developing practical experience across the end-to-end machine learning workflow,
 
 ## `03` — PROJECTS
 
+### [.NEED TO SPEED](https://github.com/PutridThunder/Need-to-Speed)
+In-development physics-based vehichle testbed for autonomous driving agents. Aiming to test the driving capabilities of an autonomous agent in a dynamic environment with specific goals. Intended for experimentation, simulation, and entertainment 
+
+`JavaScript` · `THREE.js`
+
 ### .FLAGSHIP 🔒
 Personal AI assistant integrating a locally hosted language model, persistent memory, and a custom web interface.
 
@@ -71,9 +76,3 @@ Air-quality data analysis and regression modeling to predict carbon monoxide con
 Browser-based arcade game featuring interactive gameplay and persistent player progression.
 
 `TypeScript` · `Local Storage`
-
-## `04` — INTERESTS
-
-<sub>*README under development, more projects and technical documentation underway*</sub>
-
-*GitHub profile under reorganization*
