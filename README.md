@@ -51,7 +51,8 @@ Developing experience across the end-to-end machine learning workflow, with a fo
 ## `03` — PROJECTS
 
 ### [.SDA FINAL PROJECT](https://github.com/PutridThunder/SDA-100-Correlation-Between-Braking-and-Section-Times)
-My Final Project for SDA 100, developing a research paper observing the correlation between Formula 1 braking behavior and  section times
+My Final Project for SDA 100, developing a research paper observing the correlation between Formula 1 braking behavior and section times.
+
 `R` · `Ggplot2` · `MS Word`
 
 ### [.NEED TO SPEED](https://github.com/PutridThunder/Need-to-Speed)
